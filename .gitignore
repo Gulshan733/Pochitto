@@ -1,0 +1,13 @@
+# Never publish the signing key: anyone who has it can ship an "update" to your app.
+signing-key/
+node_modules/
+target/
+dist/
+agent/src/main/resources/web/
+*.keystore
+
+*.p12
+*.jks
+*password*
+.env
+*.tar.gz

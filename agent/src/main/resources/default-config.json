@@ -1,0 +1,511 @@
+{
+  "theme": "obsidian",
+  "pages": [
+    {
+      "id": "apps",
+      "name": "Apps",
+      "kind": "apps",
+      "columns": 4,
+      "rows": 3,
+      "buttons": [
+        {
+          "id": "a1",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a2",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a3",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a4",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a5",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a6",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a7",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a8",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a9",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a10",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a11",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        },
+        {
+          "id": "a12",
+          "label": "",
+          "icon": "app",
+          "color": "#8ea6cc"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "General",
+      "columns": 5,
+      "rows": 3,
+      "buttons": [
+        {
+          "id": "b1",
+          "label": "Play / Pause",
+          "icon": "play",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "media",
+            "value": "playpause"
+          }
+        },
+        {
+          "id": "b2",
+          "label": "Previous",
+          "icon": "skip-back",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "media",
+            "value": "previous"
+          }
+        },
+        {
+          "id": "b3",
+          "label": "Next",
+          "icon": "skip-forward",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "media",
+            "value": "next"
+          }
+        },
+        {
+          "id": "b4",
+          "label": "Volume down",
+          "icon": "volume-1",
+          "color": "#38bdf8",
+          "action": {
+            "type": "media",
+            "value": "volumedown"
+          }
+        },
+        {
+          "id": "b5",
+          "label": "Volume up",
+          "icon": "volume-2",
+          "color": "#38bdf8",
+          "action": {
+            "type": "media",
+            "value": "volumeup"
+          }
+        },
+        {
+          "id": "b6",
+          "label": "Mute",
+          "icon": "volume-x",
+          "color": "#fb7185",
+          "action": {
+            "type": "media",
+            "value": "mute"
+          }
+        },
+        {
+          "id": "b7",
+          "label": "Screenshot",
+          "icon": "camera",
+          "color": "#34d399",
+          "action": {
+            "type": "hotkey",
+            "value": "win+shift+s"
+          }
+        },
+        {
+          "id": "b8",
+          "label": "Show desktop",
+          "icon": "monitor",
+          "color": "#34d399",
+          "action": {
+            "type": "hotkey",
+            "value": "win+d"
+          }
+        },
+        {
+          "id": "b9",
+          "label": "File Explorer",
+          "icon": "folder",
+          "color": "#fbbf24",
+          "action": {
+            "type": "hotkey",
+            "value": "win+e"
+          }
+        },
+        {
+          "id": "b10",
+          "label": "Clipboard",
+          "icon": "clipboard",
+          "color": "#fbbf24",
+          "action": {
+            "type": "hotkey",
+            "value": "win+v"
+          }
+        },
+        {
+          "id": "b11",
+          "label": "Copy",
+          "icon": "copy",
+          "color": "#38bdf8",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+c"
+          }
+        },
+        {
+          "id": "b12",
+          "label": "Paste",
+          "icon": "clipboard-paste",
+          "color": "#38bdf8",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+v"
+          }
+        },
+        {
+          "id": "b13",
+          "label": "Undo",
+          "icon": "undo",
+          "color": "#e879f9",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+z"
+          }
+        },
+        {
+          "id": "b14",
+          "label": "Coding",
+          "icon": "code",
+          "color": "#34d399",
+          "action": {
+            "type": "page",
+            "value": "code"
+          }
+        },
+        {
+          "id": "b15",
+          "label": "Streaming",
+          "icon": "radio",
+          "color": "#fb7185",
+          "action": {
+            "type": "page",
+            "value": "stream"
+          }
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "name": "Coding",
+      "columns": 5,
+      "rows": 3,
+      "buttons": [
+        {
+          "id": "b16",
+          "label": "Command palette",
+          "icon": "command",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+shift+p"
+          }
+        },
+        {
+          "id": "b17",
+          "label": "Quick open",
+          "icon": "search",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+p"
+          }
+        },
+        {
+          "id": "b18",
+          "label": "Terminal",
+          "icon": "terminal",
+          "color": "#34d399",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+`"
+          }
+        },
+        {
+          "id": "b19",
+          "label": "Save",
+          "icon": "save",
+          "color": "#38bdf8",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+s"
+          }
+        },
+        {
+          "id": "b20",
+          "label": "Find in files",
+          "icon": "file-search",
+          "color": "#38bdf8",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+shift+f"
+          }
+        },
+        {
+          "id": "b21",
+          "label": "Run",
+          "icon": "play",
+          "color": "#34d399",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+f5"
+          }
+        },
+        {
+          "id": "b22",
+          "label": "Debug",
+          "icon": "bug",
+          "color": "#fb7185",
+          "action": {
+            "type": "hotkey",
+            "value": "f5"
+          }
+        },
+        {
+          "id": "b23",
+          "label": "Stop",
+          "icon": "square",
+          "color": "#fb7185",
+          "action": {
+            "type": "hotkey",
+            "value": "shift+f5"
+          }
+        },
+        {
+          "id": "b24",
+          "label": "Comment line",
+          "icon": "message",
+          "color": "#fbbf24",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+/"
+          }
+        },
+        {
+          "id": "b25",
+          "label": "GitHub",
+          "icon": "git-branch",
+          "color": "#e879f9",
+          "action": {
+            "type": "url",
+            "value": "https://github.com"
+          }
+        },
+        {
+          "id": "b26",
+          "label": "git status",
+          "icon": "git-commit",
+          "color": "#e879f9",
+          "action": {
+            "type": "text",
+            "value": "git status\n"
+          }
+        },
+        {
+          "id": "b27",
+          "label": "git pull",
+          "icon": "download",
+          "color": "#e879f9",
+          "action": {
+            "type": "text",
+            "value": "git pull\n"
+          }
+        },
+        {
+          "id": "b28",
+          "label": "VS Code",
+          "icon": "code",
+          "color": "#38bdf8",
+          "action": {
+            "type": "open",
+            "value": "code"
+          }
+        },
+        {
+          "id": "b29",
+          "label": "Home",
+          "icon": "home",
+          "color": "#fbbf24",
+          "action": {
+            "type": "page",
+            "value": "home"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stream",
+      "name": "Streaming",
+      "columns": 5,
+      "rows": 3,
+      "buttons": [
+        {
+          "id": "b30",
+          "label": "Scene 1",
+          "icon": "monitor",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+alt+shift+1"
+          }
+        },
+        {
+          "id": "b31",
+          "label": "Scene 2",
+          "icon": "camera",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+alt+shift+2"
+          }
+        },
+        {
+          "id": "b32",
+          "label": "Scene 3",
+          "icon": "layout",
+          "color": "#8ea6cc",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+alt+shift+3"
+          }
+        },
+        {
+          "id": "b33",
+          "label": "Record",
+          "icon": "circle",
+          "color": "#fb7185",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+alt+shift+r"
+          }
+        },
+        {
+          "id": "b34",
+          "label": "Go live",
+          "icon": "radio",
+          "color": "#fb7185",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+alt+shift+s"
+          }
+        },
+        {
+          "id": "b35",
+          "label": "Mic",
+          "icon": "mic",
+          "color": "#34d399",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+alt+shift+m"
+          }
+        },
+        {
+          "id": "b36",
+          "label": "Desktop audio",
+          "icon": "headphones",
+          "color": "#34d399",
+          "action": {
+            "type": "hotkey",
+            "value": "ctrl+alt+shift+a"
+          }
+        },
+        {
+          "id": "b37",
+          "label": "Play / Pause",
+          "icon": "play",
+          "color": "#38bdf8",
+          "action": {
+            "type": "media",
+            "value": "playpause"
+          }
+        },
+        {
+          "id": "b38",
+          "label": "Volume down",
+          "icon": "volume-1",
+          "color": "#38bdf8",
+          "action": {
+            "type": "media",
+            "value": "volumedown"
+          }
+        },
+        {
+          "id": "b39",
+          "label": "Volume up",
+          "icon": "volume-2",
+          "color": "#38bdf8",
+          "action": {
+            "type": "media",
+            "value": "volumeup"
+          }
+        },
+        {
+          "id": "b40",
+          "label": "Home",
+          "icon": "home",
+          "color": "#fbbf24",
+          "action": {
+            "type": "page",
+            "value": "home"
+          }
+        }
+      ]
+    }
+  ],
+  "version": 2
+}

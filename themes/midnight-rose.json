@@ -1,0 +1,18 @@
+{
+  "id": "midnight-rose",
+  "name": "Midnight Rose",
+  "style": "glass",
+  "vars": {
+    "bg": "radial-gradient(100% 90% at 80% 0%, #3a1630 0%, #0c0910 65%)",
+    "well": "#000000",
+    "screen": "linear-gradient(160deg, #2a1422 0%, #0d080c 100%)",
+    "bezel": "rgba(255,255,255,0.14)",
+    "glow": "0.6",
+    "gloss": "0.9",
+    "text": "#fdf2f8",
+    "muted": "#b59aad",
+    "accent": "#fb7185",
+    "radius": "20px",
+    "panel": "rgba(255,255,255,0.06)"
+  }
+}

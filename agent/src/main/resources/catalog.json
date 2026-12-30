@@ -1,0 +1,564 @@
+[
+ {
+  "id": "claude",
+  "name": "Claude",
+  "category": "AI",
+  "match": [
+   "Claude"
+  ],
+  "url": "https://claude.ai",
+  "exe": [
+   "claude.exe"
+  ]
+ },
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "category": "AI",
+  "match": [
+   "ChatGPT"
+  ],
+  "url": "https://chatgpt.com",
+  "exe": [
+   "ChatGPT.exe"
+  ]
+ },
+ {
+  "id": "gemini",
+  "name": "Gemini",
+  "category": "AI",
+  "match": [
+   "Gemini",
+   "Google Gemini"
+  ],
+  "url": "https://gemini.google.com"
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "category": "AI",
+  "match": [
+   "Perplexity"
+  ],
+  "url": "https://www.perplexity.ai"
+ },
+ {
+  "id": "wispr",
+  "name": "Wispr Flow",
+  "category": "AI",
+  "match": [
+   "Wispr Flow",
+   "Flow"
+  ],
+  "url": "",
+  "exe": [
+   "Wispr Flow.exe"
+  ]
+ },
+ {
+  "id": "copilot",
+  "name": "Copilot",
+  "category": "AI",
+  "match": [
+   "Copilot",
+   "Microsoft Copilot"
+  ],
+  "url": "https://copilot.microsoft.com"
+ },
+ {
+  "id": "vscode",
+  "name": "VS Code",
+  "category": "Code",
+  "match": [
+   "Visual Studio Code"
+  ],
+  "url": "",
+  "exe": [
+   "Code.exe"
+  ]
+ },
+ {
+  "id": "cursor",
+  "name": "Cursor",
+  "category": "Code",
+  "match": [
+   "Cursor"
+  ],
+  "url": "",
+  "exe": [
+   "Cursor.exe"
+  ]
+ },
+ {
+  "id": "windsurf",
+  "name": "Windsurf",
+  "category": "Code",
+  "match": [
+   "Windsurf"
+  ],
+  "url": "",
+  "exe": [
+   "Windsurf.exe"
+  ]
+ },
+ {
+  "id": "visualstudio",
+  "name": "Visual Studio",
+  "category": "Code",
+  "match": [
+   "Visual Studio"
+  ],
+  "url": "",
+  "exe": [
+   "devenv.exe"
+  ]
+ },
+ {
+  "id": "intellij",
+  "name": "IntelliJ IDEA",
+  "category": "Code",
+  "match": [
+   "IntelliJ IDEA"
+  ],
+  "url": "",
+  "exe": [
+   "idea64.exe"
+  ]
+ },
+ {
+  "id": "pycharm",
+  "name": "PyCharm",
+  "category": "Code",
+  "match": [
+   "PyCharm"
+  ],
+  "url": "",
+  "exe": [
+   "pycharm64.exe"
+  ]
+ },
+ {
+  "id": "webstorm",
+  "name": "WebStorm",
+  "category": "Code",
+  "match": [
+   "WebStorm"
+  ],
+  "url": "",
+  "exe": [
+   "webstorm64.exe"
+  ]
+ },
+ {
+  "id": "androidstudio",
+  "name": "Android Studio",
+  "category": "Code",
+  "match": [
+   "Android Studio"
+  ],
+  "url": "",
+  "exe": [
+   "studio64.exe"
+  ]
+ },
+ {
+  "id": "terminal",
+  "name": "Terminal",
+  "category": "Code",
+  "match": [
+   "Terminal",
+   "Windows Terminal"
+  ],
+  "url": "",
+  "exe": [
+   "WindowsTerminal.exe"
+  ]
+ },
+ {
+  "id": "powershell",
+  "name": "PowerShell",
+  "category": "Code",
+  "match": [
+   "PowerShell",
+   "Windows PowerShell"
+  ],
+  "url": ""
+ },
+ {
+  "id": "githubdesktop",
+  "name": "GitHub Desktop",
+  "category": "Code",
+  "match": [
+   "GitHub Desktop"
+  ],
+  "url": "",
+  "exe": [
+   "GitHubDesktop.exe"
+  ]
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "category": "Code",
+  "match": [],
+  "url": "https://github.com"
+ },
+ {
+  "id": "docker",
+  "name": "Docker Desktop",
+  "category": "Code",
+  "match": [
+   "Docker Desktop"
+  ],
+  "url": "",
+  "exe": [
+   "Docker Desktop.exe"
+  ]
+ },
+ {
+  "id": "postman",
+  "name": "Postman",
+  "category": "Code",
+  "match": [
+   "Postman"
+  ],
+  "url": "",
+  "exe": [
+   "Postman.exe"
+  ]
+ },
+ {
+  "id": "dbeaver",
+  "name": "DBeaver",
+  "category": "Code",
+  "match": [
+   "DBeaver"
+  ],
+  "url": "",
+  "exe": [
+   "dbeaver.exe"
+  ]
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "category": "Design",
+  "match": [
+   "Figma"
+  ],
+  "url": "https://www.figma.com",
+  "exe": [
+   "Figma.exe"
+  ]
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "category": "Design",
+  "match": [
+   "Canva"
+  ],
+  "url": "https://www.canva.com",
+  "exe": [
+   "Canva.exe"
+  ]
+ },
+ {
+  "id": "photoshop",
+  "name": "Photoshop",
+  "category": "Design",
+  "match": [
+   "Adobe Photoshop"
+  ],
+  "url": "",
+  "exe": [
+   "Photoshop.exe"
+  ]
+ },
+ {
+  "id": "illustrator",
+  "name": "Illustrator",
+  "category": "Design",
+  "match": [
+   "Adobe Illustrator"
+  ],
+  "url": "",
+  "exe": [
+   "Illustrator.exe"
+  ]
+ },
+ {
+  "id": "premiere",
+  "name": "Premiere Pro",
+  "category": "Design",
+  "match": [
+   "Adobe Premiere Pro"
+  ],
+  "url": "",
+  "exe": [
+   "Adobe Premiere Pro.exe"
+  ]
+ },
+ {
+  "id": "aftereffects",
+  "name": "After Effects",
+  "category": "Design",
+  "match": [
+   "Adobe After Effects"
+  ],
+  "url": "",
+  "exe": [
+   "AfterFX.exe"
+  ]
+ },
+ {
+  "id": "blender",
+  "name": "Blender",
+  "category": "Design",
+  "match": [
+   "Blender"
+  ],
+  "url": "",
+  "exe": [
+   "blender.exe"
+  ]
+ },
+ {
+  "id": "slack",
+  "name": "Slack",
+  "category": "Work",
+  "match": [
+   "Slack"
+  ],
+  "url": "https://app.slack.com",
+  "exe": [
+   "slack.exe"
+  ]
+ },
+ {
+  "id": "discord",
+  "name": "Discord",
+  "category": "Work",
+  "match": [
+   "Discord"
+  ],
+  "url": "https://discord.com/app",
+  "exe": [
+   "Discord.exe"
+  ]
+ },
+ {
+  "id": "teams",
+  "name": "Teams",
+  "category": "Work",
+  "match": [
+   "Microsoft Teams",
+   "Teams"
+  ],
+  "url": "https://teams.microsoft.com",
+  "exe": [
+   "ms-teams.exe",
+   "Teams.exe"
+  ]
+ },
+ {
+  "id": "zoom",
+  "name": "Zoom",
+  "category": "Work",
+  "match": [
+   "Zoom",
+   "Zoom Workplace"
+  ],
+  "url": "",
+  "exe": [
+   "Zoom.exe"
+  ]
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "category": "Work",
+  "match": [
+   "Notion"
+  ],
+  "url": "https://www.notion.so",
+  "exe": [
+   "Notion.exe"
+  ]
+ },
+ {
+  "id": "obsidian",
+  "name": "Obsidian",
+  "category": "Work",
+  "match": [
+   "Obsidian"
+  ],
+  "url": "",
+  "exe": [
+   "Obsidian.exe"
+  ]
+ },
+ {
+  "id": "linear",
+  "name": "Linear",
+  "category": "Work",
+  "match": [
+   "Linear"
+  ],
+  "url": "https://linear.app",
+  "exe": [
+   "Linear.exe"
+  ]
+ },
+ {
+  "id": "gmail",
+  "name": "Gmail",
+  "category": "Work",
+  "match": [
+   "Gmail"
+  ],
+  "url": "https://mail.google.com"
+ },
+ {
+  "id": "calendar",
+  "name": "Google Calendar",
+  "category": "Work",
+  "match": [],
+  "url": "https://calendar.google.com"
+ },
+ {
+  "id": "obs",
+  "name": "OBS Studio",
+  "category": "Media",
+  "match": [
+   "OBS Studio"
+  ],
+  "url": "",
+  "exe": [
+   "obs64.exe"
+  ]
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "category": "Media",
+  "match": [
+   "Spotify"
+  ],
+  "url": "https://open.spotify.com",
+  "exe": [
+   "Spotify.exe"
+  ]
+ },
+ {
+  "id": "youtube",
+  "name": "YouTube",
+  "category": "Media",
+  "match": [
+   "YouTube"
+  ],
+  "url": "https://www.youtube.com"
+ },
+ {
+  "id": "vlc",
+  "name": "VLC",
+  "category": "Media",
+  "match": [
+   "VLC media player"
+  ],
+  "url": "",
+  "exe": [
+   "vlc.exe"
+  ]
+ },
+ {
+  "id": "chrome",
+  "name": "Chrome",
+  "category": "Browsers",
+  "match": [
+   "Google Chrome"
+  ],
+  "url": "",
+  "exe": [
+   "chrome.exe"
+  ]
+ },
+ {
+  "id": "edge",
+  "name": "Edge",
+  "category": "Browsers",
+  "match": [
+   "Microsoft Edge"
+  ],
+  "url": "",
+  "exe": [
+   "msedge.exe"
+  ]
+ },
+ {
+  "id": "firefox",
+  "name": "Firefox",
+  "category": "Browsers",
+  "match": [
+   "Firefox"
+  ],
+  "url": "",
+  "exe": [
+   "firefox.exe"
+  ]
+ },
+ {
+  "id": "brave",
+  "name": "Brave",
+  "category": "Browsers",
+  "match": [
+   "Brave"
+  ],
+  "url": "",
+  "exe": [
+   "brave.exe"
+  ]
+ },
+ {
+  "id": "explorer",
+  "name": "File Explorer",
+  "category": "Tools",
+  "match": [
+   "File Explorer"
+  ],
+  "url": ""
+ },
+ {
+  "id": "notepad",
+  "name": "Notepad",
+  "category": "Tools",
+  "match": [
+   "Notepad"
+  ],
+  "url": "",
+  "exe": [
+   "notepad.exe"
+  ]
+ },
+ {
+  "id": "calculator",
+  "name": "Calculator",
+  "category": "Tools",
+  "match": [
+   "Calculator"
+  ],
+  "url": "",
+  "exe": [
+   "CalculatorApp.exe"
+  ]
+ },
+ {
+  "id": "snipping",
+  "name": "Snipping Tool",
+  "category": "Tools",
+  "match": [
+   "Snipping Tool"
+  ],
+  "url": ""
+ }
+]

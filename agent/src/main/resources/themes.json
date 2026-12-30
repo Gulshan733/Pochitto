@@ -1,0 +1,110 @@
+[
+  {
+    "id": "obsidian",
+    "name": "Obsidian Glass",
+    "style": "glass",
+    "vars": {
+      "bg": "radial-gradient(110% 100% at 50% 0%, #1b1d22 0%, #0a0b0d 60%, #050506 100%)",
+      "well": "#000000",
+      "screen": "radial-gradient(120% 120% at 50% 0%, #15171c 0%, #050608 70%)",
+      "bezel": "rgba(255,255,255,0.14)",
+      "text": "#f4f6fa",
+      "muted": "#868c98",
+      "accent": "#9fd8ff",
+      "radius": "22%",
+      "panel": "rgba(255,255,255,0.06)",
+      "glow": "0.55",
+      "gloss": "0.9"
+    }
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "style": "glass",
+    "vars": {
+      "bg": "radial-gradient(80% 90% at 0% 0%, #0b4a55 0%, transparent 65%), radial-gradient(70% 90% at 100% 100%, #5a1d3f 0%, transparent 65%), #06090f",
+      "well": "rgba(0,0,0,0.55)",
+      "screen": "radial-gradient(90% 80% at 15% 0%, #12606a 0%, transparent 70%), radial-gradient(90% 90% at 100% 100%, #66213f 0%, transparent 70%), #0a0e18",
+      "bezel": "rgba(255,255,255,0.24)",
+      "text": "#ffffff",
+      "muted": "#aebccc",
+      "accent": "#5eead4",
+      "radius": "24%",
+      "panel": "rgba(255,255,255,0.09)",
+      "glow": "0.7",
+      "gloss": "1"
+    }
+  },
+  {
+    "id": "graphite",
+    "name": "Graphite",
+    "style": "flat",
+    "vars": {
+      "bg": "#131416",
+      "well": "#0a0a0b",
+      "screen": "#1b1d1f",
+      "bezel": "rgba(255,255,255,0.07)",
+      "text": "#e9eaeb",
+      "muted": "#878c92",
+      "accent": "#d8dadd",
+      "radius": "16%",
+      "panel": "#1c1e20",
+      "glow": "0.15",
+      "gloss": "0.25"
+    }
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "style": "neon",
+    "vars": {
+      "bg": "radial-gradient(100% 90% at 50% 120%, #2a0a2c 0%, #050307 65%)",
+      "well": "#000000",
+      "screen": "#06040a",
+      "bezel": "rgba(255,255,255,0.08)",
+      "text": "#f7f2ff",
+      "muted": "#93859f",
+      "accent": "#ff3fb4",
+      "radius": "20%",
+      "panel": "#100a16",
+      "glow": "1",
+      "gloss": "0.6"
+    }
+  },
+  {
+    "id": "hardware",
+    "name": "Hardware",
+    "style": "keycap",
+    "vars": {
+      "bg": "linear-gradient(180deg, #c9ccd0 0%, #a4a8ae 100%)",
+      "well": "#1c1d1f",
+      "screen": "linear-gradient(180deg, #1a1b1e 0%, #0b0c0e 100%)",
+      "bezel": "rgba(255,255,255,0.30)",
+      "text": "#f1f1ee",
+      "muted": "#3f4349",
+      "accent": "#d9480f",
+      "radius": "14%",
+      "panel": "rgba(255,255,255,0.45)",
+      "glow": "0.35",
+      "gloss": "0.8"
+    }
+  },
+  {
+    "id": "frost",
+    "name": "Frost",
+    "style": "glass",
+    "vars": {
+      "bg": "radial-gradient(80% 90% at 0% 0%, #cfe2f5 0%, transparent 70%), radial-gradient(80% 90% at 100% 100%, #f3dfe4 0%, transparent 70%), #eceff3",
+      "well": "rgba(120,135,160,0.28)",
+      "screen": "linear-gradient(180deg, #ffffff 0%, #e9edf4 100%)",
+      "bezel": "#ffffff",
+      "text": "#161a22",
+      "muted": "#5d6574",
+      "accent": "#0b6bcb",
+      "radius": "22%",
+      "panel": "rgba(255,255,255,0.7)",
+      "glow": "0.3",
+      "gloss": "0.7"
+    }
+  }
+]
